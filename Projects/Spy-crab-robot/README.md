@@ -1,5 +1,13 @@
 # Spy Crab Robot ![Spy Crab Robot Assembly](./Images/full-assembly.JPG)
 
+<p align="center">
+  <img src="./Images/full-assembly.JPG" width="750">
+</p>
+
+<p align="center">
+  <em>Figure 1 — Complete mechanical assembly designed in SolidWorks.</em>
+</p>
+
 ### Biomimetic Marine Robotic Mechanism
 
 **University of Ottawa — MCG2501**
