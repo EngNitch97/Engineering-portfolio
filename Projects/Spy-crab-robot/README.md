@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <em>Figure 1 — Complete mechanical assembly designed in SolidWorks.</em>
+  <em>Figure 1 - Complete mechanical assembly designed in SolidWorks.</em>
 </p>
 
 ### Biomimetic Marine Robotic Mechanism
@@ -33,21 +33,25 @@ compact assembly.
 
 ## Mechanical Architecture
 
-The Spy Crab Robot integrates a compact mechanical
-architecture consisting of a protective body,
-an internal transmission system, and articulated
-leg assemblies.
+The mechanical architecture includes:
 
-The design focuses on mechanical integration,
-component alignment, motion transmission,
-and efficient use of the available internal space.
+- Central transmission shaft
+- Gear transmission system
+- Articulated leg mechanisms
+- Mechanical linkages
+- Structural chassis
+- Component mounting interfaces
+
+The assembly was developed using SolidWorks
+to study component integration and mechanical
+motion.
 
 <p align="center">
   <img src="./Images/internal-mechanism.JPG" width="750">
 </p>
 
 <p align="center">
-  <em>Figure 2 — Internal mechanical architecture of the Spy Crab Robot.</em>
+  <em>Figure 2 - Internal mechanical architecture of the Spy Crab Robot.</em>
 </p>
 ---
 
@@ -62,32 +66,29 @@ and efficient use of the available internal space.
 
 ---
 
-## Mechanical Design
+## Mechanical Transmission System
 
-The mechanical architecture includes:
+The mechanical transmission system is designed to
+transfer motion to the articulated leg mechanisms.
 
-- Central transmission shaft
-- Gear transmission system
-- Articulated leg mechanisms
-- Mechanical linkages
-- Structural chassis
-- Component mounting interfaces
+The design integrates gears, shafts, and mechanical
+linkages within a compact robotic structure.
 
-The assembly was developed using SolidWorks
-to study component integration and mechanical
-motion.
+### Design Considerations
 
----
+- Power transmission between mechanical components.
+- Coordination of articulated leg movements.
+- Shaft and gear alignment.
+- Mechanical clearances and interference prevention.
+- Integration within the available chassis space.
 
-## Transmission System
+<p align="center">
+  <img src="./Images/gear-transmission.JPG" width="750">
+</p>
 
-The transmission mechanism distributes motion
-through gears and shafts to the articulated
-leg assemblies.
-
-The design considers synchronization,
-mechanical clearances, component alignment,
-and the available assembly space.
+<p align="center">
+  <em>Figure 3 - Mechanical transmission system.</em>
+</p>
 
 ---
 
