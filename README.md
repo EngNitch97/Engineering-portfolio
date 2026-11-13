@@ -1,58 +1,155 @@
-# Engineering-portfolio
-Mechanical engineering projects, CAD designs, automation systems and 3D printing portfolio.
+# Arnold Nitcheu
+## Mechanical Engineering Portfolio
 
-# Welcome to My Engineering Portfolio
+Mechanical Engineering Student | University of Ottawa
 
-Hi! My name is Arnold Nitcheu.
+Mechanical Design • Mechatronics • Prototyping • Manufacturing
 
-I am a Mechanical Engineering student at the University of Ottawa with a passion for designing, building, and testing engineering systems.
+---
 
-# Areas of Interest
+## About Me
 
-- Mechanical Design
-- CAD Modeling
-- Automation
-- Robotics
-- 3D Printing
-- Product Development
-- Manufacturing
-- Arduino Programming
+I am a Mechanical Engineering student at the University
+of Ottawa with a strong interest in mechanical design,
+hardware development, and electromechanical systems.
 
-# Engineering Software
+My experience combines engineering design, industrial
+manufacturing, CAD modeling, additive manufacturing (3D printing),
+and experimental testing.
+
+I enjoy transforming engineering concepts into
+functional mechanical systems through design,
+analysis, manufacturing, and validation.
+
+---
+
+## Technical Skills
+
+### Mechanical Design
 
 - SolidWorks
-- Onshape
 - Fusion 360
-- Python
-- Arduino IDE
-- MATLAB
-- Microsoft Excel
-- SAP2000
+- Mechanical Assemblies
+- Engineering Drawings
+- Mechanism Design
 
-# Current Projects
+### Engineering Analysis
 
-## Automated Bottle Conveyor System
-Design and development of an automated conveyor capable of detecting, aligning and filling bottles using Arduino and 3D printed components.
+- Statics and Dynamics
+- Mechanics of Materials
+- Fluid Mechanics
+- System Modeling
 
-## Marine Crab Robot
-Mechanical design of an underwater crab-inspired robot for locomotion on the seabed.
+### Mechatronics and Simulation
 
-## 3D Printing Projects
-Collection of practical designs created using the Bambu Lab A1 Mini.
+- MATLAB / Simulink
+- Arduino
+- Multisim
+- Sensors and Actuators
+- Feedback Control Systems
 
-# Goal
+### Manufacturing
 
-This portfolio documents my engineering journey from university projects to personal prototypes.
+- FDM 3D Printing
+- Mechanical Assembly
+- Rapid Prototyping
+- Industrial Manufacturing
 
-Each repository includes:
+---
 
-- Engineering documentation
-- CAD models
-- Technical drawings
-- Electrical diagrams
-- Arduino code
-- Testing procedures
-- Manufacturing process
-- Final results
+## Selected Engineering Projects
 
-Thank you for visiting my portfolio!
+### 01 — Marine Crab Robot
+
+Mechanical design of a biomimetic robotic mechanism
+using gears, shafts, and articulated leg linkages.
+
+**Skills:** SolidWorks, 3D printing, Mechanical Design,
+Kinematics, Gear Transmission.
+
+**Status:** CAD Design Project
+
+---
+
+### 02 — Angular Position Control System
+
+Design and development of a motorized experimental
+rig integrating a DC motor, optical encoder,
+rotating inertia bar, and feedback controller.
+
+**Skills:** SolidWorks, 3D printing, Arduino, MATLAB,
+Mechanical Integration, Control Systems.
+
+**Status:** Prototype Testing
+
+---
+
+### 03 — Intelligent Medication Dispenser
+
+Development of an automated dispensing system
+integrating three independent cartridges,
+servo-driven mechanisms, optical sensors,
+and mass verification.
+
+**Skills:** Mechanical Design, Arduino,
+Sensors, Mechatronics, 3D Printing.
+
+**Status:** In Development
+
+---
+
+### 04 — Balsa Truss Bridge
+
+Design, structural analysis, manufacturing,
+and experimental load testing of a lightweight
+balsa wood bridge.
+
+**Skills:** Structural Analysis, SAP2000,
+Statics, Experimental Testing.
+
+**Status:** Completed
+
+---
+
+### 05 — Electric Bus Data Acquisition
+
+Design and simulation of a multi-channel
+data acquisition architecture for electric
+vehicle monitoring.
+
+**Skills:** Simulink, Signal Conditioning,
+Sensors, System Integration.
+
+**Status:** Design and Simulation
+
+---
+
+## Professional Experience
+
+Industrial manufacturing experience in a
+medical technology production environment.
+
+Experience with manufacturing processes,
+quality requirements, assembly, and teamwork.
+
+---
+
+## Career Interests
+
+- Mechanical Design Engineering
+- Aerospace and Spacecraft Hardware
+- Robotics and Mechatronics
+- Product Development
+- Mechanical Testing and Validation
+
+---
+
+## Contact
+
+**Location:** Ottawa–Gatineau, Canada
+
+**Education:** University of Ottawa
+
+**Availability:** Summer 2027 Internship
+
+GitHub: [EngNitch97](https://github.com/EngNitch97)
