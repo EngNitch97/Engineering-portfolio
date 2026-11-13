@@ -43,7 +43,7 @@ component alignment, motion transmission,
 and efficient use of the available internal space.
 
 <p align="center">
-  <img src="./Images/internal-mechanism.png" width="750">
+  <img src="./Images/internal-mechanism.JPG" width="750">
 </p>
 
 <p align="center">
