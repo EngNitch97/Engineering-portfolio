@@ -59,7 +59,7 @@ analysis, manufacturing, and validation.
 
 ## Selected Engineering Projects
 
-### 01 — Marine Crab Robot
+### 01 - Marine Crab Robot
 
 Mechanical design of a biomimetic robotic mechanism
 using gears, shafts, and articulated leg linkages.
@@ -71,7 +71,7 @@ Kinematics, Gear Transmission.
 
 ---
 
-### 02 — Angular Position Control System
+### 02 - Angular Position Control System
 
 Design and development of a motorized experimental
 rig integrating a DC motor, optical encoder,
@@ -84,7 +84,7 @@ Mechanical Integration, Control Systems.
 
 ---
 
-### 03 — Intelligent Medication Dispenser
+### 03 - Intelligent Medication Dispenser
 
 Development of an automated dispensing system
 integrating three independent cartridges,
@@ -98,7 +98,7 @@ Sensors, Mechatronics, 3D Printing.
 
 ---
 
-### 04 — Balsa Truss Bridge
+### 04 - Balsa Truss Bridge
 
 Design, structural analysis, manufacturing,
 and experimental load testing of a lightweight
@@ -111,7 +111,7 @@ Statics, Experimental Testing.
 
 ---
 
-### 05 — Electric Bus Data Acquisition
+### 05 - Electric Bus Data Acquisition
 
 Design and simulation of a multi-channel
 data acquisition architecture for electric
