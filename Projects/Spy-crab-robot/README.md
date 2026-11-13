@@ -31,6 +31,24 @@ coordinated leg movement, and the integration
 of multiple mechanical components within a
 compact assembly.
 
+## Mechanical Architecture
+
+The Spy Crab Robot integrates a compact mechanical
+architecture consisting of a protective body,
+an internal transmission system, and articulated
+leg assemblies.
+
+The design focuses on mechanical integration,
+component alignment, motion transmission,
+and efficient use of the available internal space.
+
+<p align="center">
+  <img src="./Images/internal-mechanism.png" width="750">
+</p>
+
+<p align="center">
+  <em>Figure 2 — Internal mechanical architecture of the Spy Crab Robot.</em>
+</p>
 ---
 
 ## Engineering Objectives
