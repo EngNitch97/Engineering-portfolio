@@ -1,42 +1,115 @@
-# Marine Crab Robot
+# Spy Crab Robot
 
-## Overview
-The Spy Crab Robot is a mechanical engineering design project inspired by the locomotion of marine crabs.
+### Biomimetic Marine Robotic Mechanism
 
-The objective of this project was to design a lightweight, reliable and environmentally friendly underwater robot capable of moving on the seabed while respecting engineering constraints.
+**University of Ottawa — MCG2501**
 
-## Project Objectives
-- Biomimetic crab-inspired design
-- Stable locomotion on sand
-- Lightweight structure
-- Corrosion-resistant materials
-- Low environmental impact
-- Mechanical transmission system
-- 3D printable components where applicable
+Mechanical Design | Robotics | Kinematics | CAD
 
-## Engineering Skills Demonstrated
-- Mechanical Design
-- CAD Modeling
-- Engineering Calculations
-- Mechanism Design
-- Manufacturing Planning
-- Technical Documentation
-- Team Project Management
-  
-## Software Used
-- SolidWorks
-- Microsoft Office
-- Engineering Calculations
+---
 
-## Repository Structure
-- Requirements
-- CAD Models
-- Mechanical Design
-- Manufacturing
-- Photos
-- Reports
-- Presentation
-- Testing
+## Project Overview
+
+The Spy Crab Robot is a biomimetic robotic
+mechanism inspired by the locomotion of marine
+crabs.
+
+The project explores the development of a
+mechanical robotic platform for environmental
+observation and monitoring.
+
+The design focuses on mechanical transmission,
+coordinated leg movement, and the integration
+of multiple mechanical components within a
+compact assembly.
+
+---
+
+## Engineering Objectives
+
+- Develop a crab-inspired locomotion mechanism.
+- Design a mechanical transmission system.
+- Coordinate the movement of articulated legs.
+- Integrate gears, shafts, and mechanical linkages.
+- Minimize mechanical interference.
+- Develop a compact mechanical assembly.
+
+---
+
+## Mechanical Design
+
+The mechanical architecture includes:
+
+- Central transmission shaft
+- Gear transmission system
+- Articulated leg mechanisms
+- Mechanical linkages
+- Structural chassis
+- Component mounting interfaces
+
+The assembly was developed using SolidWorks
+to study component integration and mechanical
+motion.
+
+---
+
+## Transmission System
+
+The transmission mechanism distributes motion
+through gears and shafts to the articulated
+leg assemblies.
+
+The design considers synchronization,
+mechanical clearances, component alignment,
+and the available assembly space.
+
+---
+
+## Engineering Analysis
+
+The project explores:
+
+- Kinematic analysis
+- Mechanical motion transmission
+- Linkage geometry
+- Component integration
+- Mechanical interference
+- Assembly constraints
+
+---
+
+## Technical Skills
+
+| Category | Skills |
+|---|---|
+| CAD | SolidWorks |
+| Mechanical Design | Gears, shafts, linkages |
+| Analysis | Kinematics and mechanical motion |
+| Documentation | Engineering drawings |
+| Integration | Mechanical assemblies |
+
+---
 
 ## Project Status
-✅ Completed
+
+CAD Design Project
+
+The project demonstrates mechanical design
+and assembly development. Physical prototype
+testing is not included in the documented
+scope.
+
+---
+
+## Engineering Relevance
+
+This project demonstrates skills applicable
+to robotic mechanisms, aerospace hardware,
+mechanical transmissions, and compact
+mechanical systems.
+
+---
+
+[Back to Engineering Projects](../README.md)
+
+[Back to Main Portfolio](../../README.md)
