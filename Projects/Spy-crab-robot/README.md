@@ -1,4 +1,4 @@
-# Spy Crab Robot ![Spy Crab Robot Assembly](./Images/full-assembly.JPG)
+# Spy Crab Robot
 
 <p align="center">
   <img src="./Images/full-assembly.JPG" width="750">
