@@ -1,4 +1,4 @@
-# Spy Crab Robot
+# Spy Crab Robot ![Spy Crab Robot Assembly](./Images/full-assembly.png)
 
 ### Biomimetic Marine Robotic Mechanism
 
