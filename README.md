@@ -3,7 +3,7 @@
 
 Mechanical Engineering Student | University of Ottawa
 
-Mechanical Design • Mechatronics • Prototyping • Manufacturing
+Mechanical Design • Hardware Development • Mechatronics • Manufacturing
 
 ---
 
@@ -11,15 +11,19 @@ Mechanical Design • Mechatronics • Prototyping • Manufacturing
 
 I am a Mechanical Engineering student at the University
 of Ottawa with a strong interest in mechanical design,
-hardware development, and electromechanical systems.
+aerospace hardware, robotics, and electromechanical systems.
 
 My experience combines engineering design, industrial
-manufacturing, CAD modeling, additive manufacturing (3D printing),
+manufacturing, CAD modeling, additive manufacturing,
 and experimental testing.
 
-I enjoy transforming engineering concepts into
-functional mechanical systems through design,
-analysis, manufacturing, and validation.
+I enjoy transforming engineering concepts into functional
+hardware through design, analysis, manufacturing,
+assembly, and validation.
+
+My goal is to develop innovative mechanical systems
+while continuously improving my engineering,
+manufacturing, and problem-solving skills.
 
 ---
 
@@ -32,13 +36,15 @@ analysis, manufacturing, and validation.
 - Mechanical Assemblies
 - Engineering Drawings
 - Mechanism Design
+- Additive Manufacturing (3D printing)
 
 ### Engineering Analysis
 
 - Statics and Dynamics
 - Mechanics of Materials
 - Fluid Mechanics
-- System Modeling
+- Structural Analysis
+- Dynamic System Modeling
 
 ### Mechatronics and Simulation
 
@@ -47,6 +53,7 @@ analysis, manufacturing, and validation.
 - Multisim
 - Sensors and Actuators
 - Feedback Control Systems
+- SAP2000
 
 ### Manufacturing
 
@@ -59,15 +66,19 @@ analysis, manufacturing, and validation.
 
 ## Selected Engineering Projects
 
-### 01 - Marine Crab Robot
+### 01 - Spy Crab Robot
 
 Mechanical design of a biomimetic robotic mechanism
-using gears, shafts, and articulated leg linkages.
+using gears, shafts, and articulated leg mechanisms.
 
-**Skills:** SolidWorks, 3D printing, Mechanical Design,
-Kinematics, Gear Transmission.
+**Focus:** Mechanical design, kinematics, transmission,
+and assembly integration.
 
-**Status:** CAD Design Project
+**Tools:** SolidWorks
+
+**Status:** CAD Design Project- complete
+
+[Explore Project](./Projects/Spy-crab-robot/)
 
 ---
 
@@ -77,8 +88,10 @@ Design and development of a motorized experimental
 rig integrating a DC motor, optical encoder,
 rotating inertia bar, and feedback controller.
 
-**Skills:** SolidWorks, 3D printing, Arduino, MATLAB,
-Mechanical Integration, Control Systems.
+**Focus:** Mechanical integration, dynamic modeling,
+position control, and experimental testing.
+
+**Tools:** SolidWorks, Arduino, MATLAB
 
 **Status:** Prototype Testing
 
@@ -88,11 +101,13 @@ Mechanical Integration, Control Systems.
 
 Development of an automated dispensing system
 integrating three independent cartridges,
-servo-driven mechanisms, optical sensors,
+servo-driven rotary mechanisms, optical sensors,
 and mass verification.
 
-**Skills:** Mechanical Design, Arduino,
-Sensors, Mechatronics, 3D Printing.
+**Focus:** Mechanism design, sensor integration,
+fault detection, and automated sorting.
+
+**Tools:** SolidWorks, Arduino, MATLAB
 
 **Status:** In Development
 
@@ -100,12 +115,14 @@ Sensors, Mechatronics, 3D Printing.
 
 ### 04 - Balsa Truss Bridge
 
-Design, structural analysis, manufacturing,
-and experimental load testing of a lightweight
+Design, structural analysis, fabrication, and
+experimental load testing of a lightweight
 balsa wood bridge.
 
-**Skills:** Structural Analysis, SAP2000,
-Statics, Experimental Testing.
+**Focus:** Structural optimization, load paths,
+member forces, and experimental validation.
+
+**Tools:** SAP2000, Engineering Calculations
 
 **Status:** Completed
 
@@ -117,20 +134,124 @@ Design and simulation of a multi-channel
 data acquisition architecture for electric
 vehicle monitoring.
 
-**Skills:** Simulink, Signal Conditioning,
-Sensors, System Integration.
+**Focus:** Sensors, signal conditioning,
+data acquisition, and system integration.
+
+**Tools:** MATLAB, Simulink
 
 **Status:** Design and Simulation
 
 ---
 
+## Upcoming Engineering Projects
+
+The following independent projects are planned
+to further develop my skills in aerospace hardware,
+mechanical design, fluid mechanics, and experimental
+engineering.
+
+### 07 — Autonomous Satellite Docking Mechanism
+
+Design and development of a small-scale spacecraft
+docking and capture mechanism.
+
+The proposed system will include:
+
+- Self-aligning mechanical interfaces
+- Motorized capture and locking mechanisms
+- Position and locking sensors
+- Mechanical release mechanism
+- Structural and tolerance analysis
+- Experimental docking test fixture
+
+**Planned Tools:** SolidWorks, Arduino, MATLAB,
+3D Printing
+
+**Engineering Focus:** Spacecraft mechanisms,
+mechanical integration, tolerancing, and testing.
+
+**Status:** Planned
+
+---
+
+### 08 — Miniature Aerodynamic Wind Tunnel
+
+Development of a functional desktop wind tunnel
+for aerodynamic testing and airflow visualization
+around 1:18 scale vehicle models.
+
+The proposed system will include:
+
+- Flow straightening honeycomb
+- Aerodynamic contraction nozzle
+- Transparent test section
+- Variable-speed airflow system
+- Diffuser
+- Water-based flow visualization
+- Airflow measurement instrumentation
+
+**Planned Tools:** SolidWorks, Arduino, MATLAB,
+3D Printing
+
+**Engineering Focus:** Fluid mechanics,
+aerodynamic design, instrumentation, and testing.
+
+**Status:** Planned
+
+---
+
+### 09 — Spacecraft Solar Panel Deployment Mechanism
+
+Development of a compact mechanical deployment
+system inspired by spacecraft solar arrays.
+
+The proposed system will include:
+
+- Foldable solar panel structure
+- Mechanical hinges
+- Deployment actuator
+- Locking mechanism
+- Position sensing
+- Deployment reliability testing
+
+**Planned Tools:** SolidWorks, Arduino,
+Engineering Analysis, 3D Printing
+
+**Engineering Focus:** Aerospace mechanisms,
+kinematics, structural design, and reliability.
+
+**Status:** Planned
+
+---
+
 ## Professional Experience
 
-Industrial manufacturing experience in a
-medical technology production environment.
+Industrial manufacturing experience in a medical
+technology production environment.
 
 Experience with manufacturing processes,
-quality requirements, assembly, and teamwork.
+mechanical assembly, quality requirements,
+production operations, and teamwork.
+
+---
+
+## Personal Engineering Workshop — FENIT
+
+### Concept to Reality
+
+FENIT is my personal engineering and prototyping
+initiative focused on transforming ideas into
+physical products through CAD design,
+additive manufacturing, and iterative development.
+
+Areas of interest include:
+
+- Functional mechanical prototypes
+- Custom mechanical assemblies
+- Product design
+- Rapid prototyping
+- Manufacturing process development
+- Engineering innovation
 
 ---
 
@@ -141,6 +262,7 @@ quality requirements, assembly, and teamwork.
 - Robotics and Mechatronics
 - Product Development
 - Mechanical Testing and Validation
+- Advanced Manufacturing
 
 ---
 
@@ -152,4 +274,8 @@ quality requirements, assembly, and teamwork.
 
 **Availability:** Summer 2027 Internship
 
-GitHub: [EngNitch97](https://github.com/EngNitch97)
+**GitHub:** [EngNitch97](https://github.com/EngNitch97)
+
+---
+
+*From engineering concepts to functional hardware.*
