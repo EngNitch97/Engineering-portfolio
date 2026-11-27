@@ -101,7 +101,7 @@ position control, and experimental testing.
 
 Development of an automated dispensing system
 integrating three independent cartridges,
-servo-driven rotary mechanisms, optical sensors,
+stepper-driven rotary mechanisms, optical sensors,
 and mass verification.
 
 **Focus:** Mechanism design, sensor integration,
@@ -150,7 +150,7 @@ to further develop my skills in aerospace hardware,
 mechanical design, fluid mechanics, and experimental
 engineering.
 
-### 07 — Autonomous Satellite Docking Mechanism
+### 06 — Autonomous Satellite Docking Mechanism
 
 Design and development of a small-scale spacecraft
 docking and capture mechanism.
@@ -174,7 +174,7 @@ mechanical integration, tolerancing, and testing.
 
 ---
 
-### 08 — Miniature Aerodynamic Wind Tunnel
+### 07 — Miniature Aerodynamic Wind Tunnel
 
 Development of a functional desktop wind tunnel
 for aerodynamic testing and airflow visualization
