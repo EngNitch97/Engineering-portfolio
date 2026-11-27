@@ -43,8 +43,7 @@ My work included:
 - Designing the chassis and component mounting interfaces.
 - Integrating the mechanical subsystems into the complete CAD assembly.
 
-My project partner designed the gripper mechanism, which I integrated
-into the overall assembly.
+My project partner designed the gripper mechanism.
 
 ## Mechanical Architecture
 
