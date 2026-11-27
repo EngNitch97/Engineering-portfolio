@@ -31,6 +31,21 @@ coordinated leg movement, and the integration
 of multiple mechanical components within a
 compact assembly.
 
+## My Contribution
+
+I was responsible for the SolidWorks design of the transmission,
+articulated legs, and chassis, as well as the overall mechanical assembly.
+
+My work included:
+
+- Designing the gear and shaft transmission.
+- Developing the articulated leg mechanisms.
+- Designing the chassis and component mounting interfaces.
+- Integrating the mechanical subsystems into the complete CAD assembly.
+
+My project partner designed the gripper mechanism, which I integrated
+into the overall assembly.
+
 ## Mechanical Architecture
 
 The mechanical architecture includes:
