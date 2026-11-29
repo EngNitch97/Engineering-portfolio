@@ -84,7 +84,10 @@ electromechanical integration and iterative prototype testing.
 FDM 3D Printing.
 
 **Status:** Prototype built and tested.
-[Explore Project](Projects/RhythmClaw/README.md)
+
+[Explore Project](Projects/RhythmClaw/)
+
+---
 
 ### 02 - Spy Crab Robot
 
@@ -115,6 +118,8 @@ position control, and experimental testing.
 
 **Status:** Prototype built and Tested
 
+[Explore Project](./Projects/Angular-Position-Control-System/)
+
 ---
 
 ### 04 - Intelligent Medication Dispenser
@@ -130,6 +135,8 @@ fault detection, and automated sorting.
 **Tools:** SolidWorks, Arduino, MATLAB
 
 **Status:** Prototype built and tested
+
+[Explore Project](./Projects/Intelligent-Medication-Dispenser/)
 
 ---
 
