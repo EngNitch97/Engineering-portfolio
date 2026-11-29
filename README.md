@@ -33,6 +33,9 @@ manufacturing, and problem-solving skills.
 
 - SolidWorks
 - Fusion 360
+- Autodesk Inventor
+- AutoCAD
+- Onshape
 - Mechanical Assemblies
 - Engineering Drawings
 - Mechanism Design
@@ -109,7 +112,7 @@ position control, and experimental testing.
 
 **Tools:** SolidWorks, Arduino, MATLAB
 
-**Status:** Prototype Testing
+**Status:** Prototype built and Tested
 
 ---
 
@@ -125,7 +128,7 @@ fault detection, and automated sorting.
 
 **Tools:** SolidWorks, Arduino, MATLAB
 
-**Status:** In Development
+**Status:** Prototype built and tested
 
 ---
 
