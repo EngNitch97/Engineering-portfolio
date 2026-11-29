@@ -10,7 +10,7 @@
 
 ### Assistive Robotic Hand for Piano Interaction
 
-**University of Ottawa - GNG2501 | Team Project | 2025**
+**University of Ottawa - GNG2501 | Team Project
 
 Mechanical Design | Assistive Robotics | 3D Printing | Electronics Integration
 
