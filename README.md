@@ -84,6 +84,7 @@ electromechanical integration and iterative prototype testing.
 FDM 3D Printing.
 
 **Status:** Prototype built and tested.
+[Explore Project](Projects/RhythmClaw/README.md)
 
 ### 02 - Spy Crab Robot
 
