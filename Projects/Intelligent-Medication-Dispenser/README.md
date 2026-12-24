@@ -164,14 +164,6 @@ A separate rejection trial produced the following results:
 | Absolute mass error | 5.272 g |
 | Final decision | REJECT |
 
-<p align="center">
-  <img src="Images/rejection-test.png" alt="Serial Monitor record of a rejected dose" width="600">
-</p>
-
-<p align="center">
-  <em>Figure 6 - Recorded rejection when the mass check failed despite matching optical counts.</em>
-</p>
-
 The rejection record also reported an unstable scale. The underlying cause was not isolated.
 
 These demonstrations verified the implemented decision sequence but did not establish a statistical reliability rate.
@@ -208,6 +200,17 @@ This project demonstrates the integration of mechanical design, electronics, man
 The experience is relevant to mechanical product development, mechatronics, automated equipment, and prototype validation.
 
 ---
+## Demonstration Video
+
+<p align="center">
+  <a href="https://youtu.be/ls8hQnD8rWU">
+    <img src="https://img.youtube.com/vi/ls8hQnD8rWU/hqdefault.jpg" alt="Watch the Intelligent Medication Dispenser demonstration" width="650">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://youtu.be/ls8hQnD8rWU">▶ Watch the demonstration on YouTube</a>
+</p>
 
 [Back to Engineering Projects](../README.md)
 
