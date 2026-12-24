@@ -7,8 +7,6 @@
 
 ### DC Motor Control and Experimental Test Rig
 
-**University of Ottawa - MCG3706**
-
 Mechanical Design | Mechatronics | Feedback Control | Testing
 
 **Tools:** SolidWorks, Arduino, Python and 3D printing.  
