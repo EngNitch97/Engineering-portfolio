@@ -1,5 +1,4 @@
 # Intelligent Medication Dispenser
-# Intelligent Medication Dispenser
 
 ### Automated Dispensing with Optical Counting and Mass Verification
 
