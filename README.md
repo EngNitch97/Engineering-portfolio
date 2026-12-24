@@ -140,36 +140,6 @@ fault detection, and automated sorting.
 
 ---
 
-### 05 - Balsa Truss Bridge
-
-Design, structural analysis, fabrication, and
-experimental load testing of a lightweight
-balsa wood bridge.
-
-**Focus:** Structural optimization, load paths,
-member forces, and experimental validation.
-
-**Tools:** SAP2000, Engineering Calculations
-
-**Status:** Completed
-
----
-
-### 06 - Electric Bus Data Acquisition
-
-Design and simulation of a multi-channel
-data acquisition architecture for electric
-vehicle monitoring.
-
-**Focus:** Sensors, signal conditioning,
-data acquisition, and system integration.
-
-**Tools:** MATLAB, Simulink
-
-**Status:** Design and Simulation
-
----
-
 ## Upcoming Engineering Projects
 
 The following independent projects are planned
@@ -177,7 +147,7 @@ to further develop my skills in aerospace hardware,
 mechanical design, fluid mechanics, and experimental
 engineering.
 
-### 06 — Autonomous Satellite Docking Mechanism
+### 05 — Autonomous Satellite Docking Mechanism
 
 Design and development of a small-scale spacecraft
 docking and capture mechanism.
@@ -201,7 +171,7 @@ mechanical integration, tolerancing, and testing.
 
 ---
 
-### 07 — Miniature Aerodynamic Wind Tunnel
+### 06 — Miniature Aerodynamic Wind Tunnel
 
 Development of a functional desktop wind tunnel
 for aerodynamic testing and airflow visualization
@@ -227,7 +197,7 @@ aerodynamic design, instrumentation, and testing.
 
 ---
 
-### 09 — Spacecraft Solar Panel Deployment Mechanism
+### 07 — Spacecraft Solar Panel Deployment Mechanism
 
 Development of a compact mechanical deployment
 system inspired by spacecraft solar arrays.
