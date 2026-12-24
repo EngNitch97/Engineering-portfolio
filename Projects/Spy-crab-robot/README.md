@@ -10,8 +10,6 @@
 
 ### Biomimetic Marine Robotic Mechanism
 
-**University of Ottawa — MCG2501**
-
 Mechanical Design | Robotics | Kinematics | CAD
 
 ---
