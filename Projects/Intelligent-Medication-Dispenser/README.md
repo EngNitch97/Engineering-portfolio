@@ -10,8 +10,6 @@
 
 ### Automated Dispensing with Optical Counting and Mass Verification
 
-**University of Ottawa — ELG3336**
-
 Mechanical Design | Electronics | Mechatronics | Prototyping
 
 ---
